@@ -42,6 +42,8 @@ Deploying and managing containerized applications using a local `k3s` cluster.
 *   `02-docker-labs/`: Dockerfiles, Docker Compose configurations, and containerized applications.
 *   `03-linux-labs/`: Documentation and Bash scripts for system administration.
 *   `04-kubernetes-labs/`: Kubernetes manifests, Helm, and Kustomize configurations.
+*   `05-aws-base/`: AWS base + Terraform (IN PROGRESS 09/12, pending exam): VPC 2AZ kept, remote S3 state, logs + alarms + dashboard, EC2 game proved/destroyed.
+*   `06-voice-cloud/`: Voice on cloud differential (parked after Phase 5 exam).
 
 ## 🛠️ Tech Stack & Tools
 
@@ -53,7 +55,7 @@ Deploying and managing containerized applications using a local `k3s` cluster.
 
 ## 🚀 Upcoming Phases (Market-Aligned Roadmap)
 
-*   **Phase 5**: AWS Cloud & Terraform (IaC, VPC, EKS with Pod Identity & Karpenter)
-*   **Phase 6**: CI/CD with GitHub Actions (OIDC authentication, SHA-pinned actions)
+*   **Phase 5**: AWS Base + Terraform — IN PROGRESS 09/12 (pending exam): VPC 2AZ kept, EC2 game proved/destroyed, OBS live. EKS with Pod Identity & Karpenter stays parked for capstone.
+*   **Phase 6**: CI/CD with GitHub Actions (OIDC authentication, SHA-pinned actions) — NOT validated
 *   **Phase 7**: Monitoring (`kube-prometheus-stack`) & Certifications (AWS SAA-C03, CKA)
 *   **Capstone Project**
