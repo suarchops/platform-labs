@@ -36,6 +36,18 @@ Deploying and managing containerized applications using a local `k3s` cluster.
 *   **03-kustomize**: Managing configurations and name prefixes using Kustomize.
 *   **04-exam-app**: Final practical exam. A multi-resource deployment demonstrating namespace isolation, resource limits, and Gateway API routing.
 
+### Phase 5: AWS Concepts (In Progress, pending exam)
+Understanding core AWS building blocks in `eu-north-1` (school lock, SCP `p-sorb8zol`): S3, EC2, VPC, IAM, plus Lambda and DynamoDB notions. Budget $5 watches, $179 credits.
+*   **S3**: Private buckets, versioning, costs.
+*   **EC2**: Virtual servers, HA with 2AZ, costs per hour + disk + IP, stop vs terminate, SSM over SSH.
+*   **VPC**: Private networks, 2AZ subnets, free gateway vs paid NAT, security groups.
+*   **IAM**: Users, roles, least privilege, no root keys, SCP top rule.
+*   **Lambda notions** (pending): per-request compute, when vs EC2.
+*   **DynamoDB notions** (pending): Key-value store for scores, free tier, when vs S3.
+
+### Phase 6: Terraform Practices (In Progress, pending exam)
+Proving the AWS base with code in `05-aws-base/01-terraform/`: remote S3 state, $5 budget + $4 alarm path, EC2 Tower Blocks game `200 OK` on 2 devices then destroyed same day.
+
 ## 📂 Repository Structure
 
 *   `01-python-labs/`: Exercises and scripts related to Python automation.
@@ -48,14 +60,18 @@ Deploying and managing containerized applications using a local `k3s` cluster.
 ## 🛠️ Tech Stack & Tools
 
 *   **Languages**: Python 3, Bash
-*   **Infrastructure**: Docker, Docker Compose, Linux (Ubuntu Server)
+*   **Infrastructure**: Docker, Docker Compose, Linux (Ubuntu Server), AWS (EC2, VPC, S3, CloudWatch)
+*   **IaC**: Terraform (remote S3 state, native locking)
 *   **Orchestration**: Kubernetes (k3s), Helm, Kustomize, Gateway API
 *   **Version Control**: Git & GitHub
 *   **Environment**: Virtual Environments (`venv`), macOS, UTM
 
 ## 🚀 Upcoming Phases (Market-Aligned Roadmap)
 
-*   **Phase 5**: AWS Base + Terraform — IN PROGRESS 09/12 (pending exam): VPC 2AZ kept, EC2 game proved/destroyed, OBS live. EKS with Pod Identity & Karpenter stays parked for capstone.
-*   **Phase 6**: CI/CD with GitHub Actions (OIDC authentication, SHA-pinned actions) — NOT validated
-*   **Phase 7**: Monitoring (`kube-prometheus-stack`) & Certifications (AWS SAA-C03, CKA)
+*   **Phase 5**: AWS Concepts — IN PROGRESS 09/12 (pending exam)
+*   **Phase 6**: Terraform Practices — IN PROGRESS 09/12 (pending exam, close after Phase 5)
+*   **Phase 7**: CI/CD with GitHub Actions (OIDC authentication, SHA-pinned actions) — NOT validated
+*   **Phase 8**: Monitoring and Observability (CloudWatch base live in Phase 6 + `kube-prometheus-stack` later) — NOT validated
+*   **Phase 9**: Security Baseline (short, AFTER Actions) — PARKED
+*   **Phase 10**: Capstone Live Projects (base reproducible + voice differential)
 *   **Capstone Project**
