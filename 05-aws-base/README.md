@@ -1,8 +1,8 @@
-# AWS Base: Reproducible Cloud + Observability (In Progress, pending exam)
+# AWS Base: Reproducible Cloud + Observability (Phase 5 validated, Phase 6 in progress)
 
-Hands-on practice building a small but real AWS base with Terraform in `eu-north-1` (school lock, SCP `p-sorb8zol`): VPC 2AZ kept with remote S3 state, Tower Blocks game proved `200 OK` on EC2 then destroyed same day, log + alarm + email + dashboard as observability proof. Budget $5 watches, $179 credits. No domain claim until exam.
+Hands-on practice building a small but real AWS base with Terraform in `eu-north-1` (school lock, SCP `p-sorb8zol`): VPC 2AZ kept with remote S3 state, Tower Blocks game proved `200 OK` on EC2 then destroyed same day, log + alarm + email as observability proof (dashboard proved, then destroyed). Budget $5 watches, $192.98 credits. Phase 5 validated; Phase 6 exam pending.
 
-Phase 5 = concepts, Phase 6 = Terraform practices in `01-terraform/`. Close Phase 5 first, then Phase 6, before Phase 7 Actions.
+Phase 5 = concepts (validated). Phase 6 = Terraform practices in `01-terraform/`. Close Phase 6 before Phase 7 Actions.
 
 ## 📂 Repository Structure
 
@@ -29,7 +29,7 @@ terraform apply   # cents for EC2, $0 otherwise; destroy same day
 terraform destroy
 ```
 
-Live now ($0): VPC city 7, state bucket, log + ERROR filter + alarm + email-confirmed subscription, dashboard (live until Sun-Mon, ~$0.30). Destroyed after proof: S3 test bucket, EC2 game server (2 Terminated).
+Live now ($0): VPC city 7, state bucket, log + ERROR filter + alarm + email-confirmed subscription. Destroyed after proof: dashboard (recreate when real logs flow), S3 test bucket, EC2 game server (2 Terminated).
 
 ## 💰 Cost Habit
 

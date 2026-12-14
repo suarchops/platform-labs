@@ -432,4 +432,14 @@ In game/:
 
 > Enterprise: quota 0 + SCP deny + GuardDuty + Anomaly hourly + Budget Action auto-stop. No default.
 
-### 
+## Phase 5 concepts - DynamoDB
+1. DynamoDB is the managed noSQL **database service**. Data lives inside its **tables**.
+2. I find an item by its partition-key value.
+3. On-demand means AWS handles the capacity and charges for read/write. The table is continuously available.
+4. Use DynamoDB for structured items (users, score); use S3 for objects in general (backups, images, webs)
+
+## Phase 5 concepts - Lambda
+1. Lambda is a **serverless compute** service.  It runs code without managing a server.
+2. A function runs when **an event triggers** it.
+3. AWS charges for requests, execution **duration** and the configured memory.
+4. Lambda is better than EC2 when we don't need a service/code running 24/7; EC2 is better when we need an **always-on server**, a custom OS, **persistent connections** or long-running work.
