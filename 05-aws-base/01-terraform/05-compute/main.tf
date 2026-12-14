@@ -6,14 +6,14 @@ provider "aws" {
 data "aws_vpc" "lab" {
   filter {
     name   = "tag:Name"
-    values = ["suarch-lab-vpc-261202"]
+    values = ["suarch-lab-vpc"]
   }
 }
 
 data "aws_subnet" "a" {
   filter {
     name   = "tag:Name"
-    values = ["suarch-lab-public-a-261202"]
+    values = ["suarch-lab-public-a"]
   }
 }
 

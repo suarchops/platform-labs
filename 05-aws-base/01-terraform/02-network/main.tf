@@ -6,7 +6,7 @@ provider "aws" {
 resource "aws_vpc" "main" {
   cidr_block = "10.0.0.0/16"
   tags = {
-    Name = "suarch-lab-vpc-261202"
+    Name = "suarch-lab-vpc"
   }
 }
 
@@ -15,7 +15,7 @@ resource "aws_subnet" "a" {
   cidr_block        = "10.0.1.0/24"
   availability_zone = "eu-north-1a"
   tags = {
-    Name = "suarch-lab-public-a-261202"
+    Name = "suarch-lab-public-a"
   }
 }
 
@@ -24,14 +24,14 @@ resource "aws_subnet" "b" {
   cidr_block        = "10.0.2.0/24"
   availability_zone = "eu-north-1b"
   tags = {
-    Name = "suarch-lab-public-b-261202"
+    Name = "suarch-lab-public-b"
   }
 }
 
 resource "aws_internet_gateway" "main" {
   vpc_id = aws_vpc.main.id
   tags = {
-    Name = "suarch-lab-igw-261202"
+    Name = "suarch-lab-igw"
   }
 }
 
@@ -42,7 +42,7 @@ resource "aws_route_table" "public" {
     gateway_id = aws_internet_gateway.main.id
   }
   tags = {
-    Name = "suarch-lab-public-rt-261202"
+    Name = "suarch-lab-public-rt"
   }
 }
 
