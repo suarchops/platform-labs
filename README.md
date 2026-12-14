@@ -48,6 +48,11 @@ Understanding core AWS building blocks in `eu-north-1` (school lock, SCP `p-sorb
 ### Phase 6: Terraform Practices (Completed, VALIDATED)
 Proving the AWS base with code in `05-aws-base/01-terraform/`: remote S3 state, $5 Budget alerts (billing alarm blocked by SCP in `us-east-1`), EC2 Tower Blocks game `200 OK` on 2 devices then destroyed same day.
 
+### Phase 7: CI/CD with GitHub Actions (In Progress)
+*   **Git**: branch, PR, conflict, revert (in progress).
+*   **Actions**: triggers, jobs, SHA-pinned actions (pending).
+*   **AWS pipeline**: `plan` on PR, `apply` on `main`, OIDC with no long keys (pending).
+
 ## 📂 Repository Structure
 
 *   `01-python-labs/`: Exercises and scripts related to Python automation.
@@ -66,12 +71,8 @@ Proving the AWS base with code in `05-aws-base/01-terraform/`: remote S3 state, 
 *   **Version Control**: Git & GitHub
 *   **Environment**: Virtual Environments (`venv`), macOS, UTM
 
-## 🚀 Upcoming Phases (Market-Aligned Roadmap)
+## 🚀 Future Phases (Market-Aligned Roadmap)
 
-*   **Phase 5**: AWS Concepts — VALIDATED 14/12
-*   **Phase 6**: Terraform Practices — VALIDATED 14/12
-*   **Phase 7**: CI/CD with GitHub Actions (OIDC authentication, SHA-pinned actions) — NOT validated
 *   **Phase 8**: Monitoring and Observability (CloudWatch base live in Phase 6 + `kube-prometheus-stack` later) — NOT validated
 *   **Phase 9**: Security Baseline (short, AFTER Actions) — PARKED
 *   **Phase 10**: Capstone Live Projects (base reproducible + voice differential)
-*   **Capstone Project**
