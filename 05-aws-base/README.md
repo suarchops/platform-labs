@@ -1,8 +1,8 @@
-# AWS Base: Reproducible Cloud + Observability (Phase 5 validated, Phase 6 in progress)
+# AWS Base: Reproducible Cloud + Observability (Phase 5+6 validated)
 
-Hands-on practice building a small but real AWS base with Terraform in `eu-north-1` (school lock, SCP `p-sorb8zol`): VPC 2AZ kept with remote S3 state, Tower Blocks game proved `200 OK` on EC2 then destroyed same day, log + alarm + email as observability proof (dashboard proved, then destroyed). Budget $5 watches, $192.98 credits. Phase 5 validated; Phase 6 exam pending.
+Hands-on practice building a small but real AWS base with Terraform in `eu-north-1` (school lock, SCP `p-sorb8zol`): VPC 2AZ kept with remote S3 state, Tower Blocks game proved `200 OK` on EC2 then destroyed same day, log + alarm + email as observability proof (dashboard proved, then destroyed). Budget $5 watches, $192.98 credits. Phases 5 and 6 validated.
 
-Phase 5 = concepts (validated). Phase 6 = Terraform practices in `01-terraform/`. Close Phase 6 before Phase 7 Actions.
+Phase 5 = concepts (validated). Phase 6 = Terraform practices in `01-terraform/` (validated). Next is Phase 7 Actions.
 
 ## 📂 Repository Structure
 

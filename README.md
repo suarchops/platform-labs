@@ -45,8 +45,8 @@ Understanding core AWS building blocks in `eu-north-1` (school lock, SCP `p-sorb
 *   **Lambda notions**: per-request compute, when vs EC2.
 *   **DynamoDB notions**: Key-value store for scores, free tier, when vs S3.
 
-### Phase 6: Terraform Practices (In Progress, pending exam)
-Proving the AWS base with code in `05-aws-base/01-terraform/`: remote S3 state, $5 budget + $4 alarm path, EC2 Tower Blocks game `200 OK` on 2 devices then destroyed same day.
+### Phase 6: Terraform Practices (Completed, VALIDATED)
+Proving the AWS base with code in `05-aws-base/01-terraform/`: remote S3 state, $5 Budget alerts (billing alarm blocked by SCP in `us-east-1`), EC2 Tower Blocks game `200 OK` on 2 devices then destroyed same day.
 
 ## 📂 Repository Structure
 
@@ -54,7 +54,7 @@ Proving the AWS base with code in `05-aws-base/01-terraform/`: remote S3 state, 
 *   `02-docker-labs/`: Dockerfiles, Docker Compose configurations, and containerized applications.
 *   `03-linux-labs/`: Documentation and Bash scripts for system administration.
 *   `04-kubernetes-labs/`: Kubernetes manifests, Helm, and Kustomize configurations.
-*   `05-aws-base/`: AWS base + Terraform (Phase 5 VALIDATED 14/12; Phase 6 IN PROGRESS, pending exam): VPC 2AZ kept, remote S3 state, logs + alarms + dashboard proof, EC2 game proved/destroyed.
+*   `05-aws-base/`: AWS base + Terraform (Phase 5+6 VALIDATED 14/12): VPC 2AZ kept, remote S3 state, logs + alarms + dashboard proof, EC2 game proved/destroyed.
 *   `06-voice-cloud/`: Voice on cloud differential (parked for Phase 10).
 
 ## 🛠️ Tech Stack & Tools
@@ -69,7 +69,7 @@ Proving the AWS base with code in `05-aws-base/01-terraform/`: remote S3 state, 
 ## 🚀 Upcoming Phases (Market-Aligned Roadmap)
 
 *   **Phase 5**: AWS Concepts — VALIDATED 14/12
-*   **Phase 6**: Terraform Practices — IN PROGRESS (pending exam)
+*   **Phase 6**: Terraform Practices — VALIDATED 14/12
 *   **Phase 7**: CI/CD with GitHub Actions (OIDC authentication, SHA-pinned actions) — NOT validated
 *   **Phase 8**: Monitoring and Observability (CloudWatch base live in Phase 6 + `kube-prometheus-stack` later) — NOT validated
 *   **Phase 9**: Security Baseline (short, AFTER Actions) — PARKED
