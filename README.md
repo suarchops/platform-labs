@@ -46,7 +46,13 @@ Understanding core AWS building blocks in `eu-north-1` (school lock, SCP `p-sorb
 *   **DynamoDB notions**: Key-value store for scores, free tier, when vs S3.
 
 ### Phase 6: Terraform Practices (Completed, VALIDATED)
-Proving the AWS base with code in `05-aws-base/01-terraform/`: remote S3 state, $5 Budget alerts (billing alarm blocked by SCP in `us-east-1`), EC2 Tower Blocks game `200 OK` on 2 devices then destroyed same day.
+Proving the AWS base with code in `05-aws-base/01-terraform/`:
+*   **Workflow**: `init`, `fmt`, `validate`, `plan`, `apply`, `destroy`.
+*   **Remote state**: S3 backend with versioning + lockfile; backend key kept on live infra.
+*   **Proved/destroyed**: S3 test bucket; EC2 Tower Blocks game `200 OK` on 2 devices, destroyed same day.
+*   **Observability**: Stable log group + ERROR filter/alarm/SNS email; dashboard proved, then destroyed.
+*   **Unify**: Providers `~> 6.0`, stable names/tags, lockfiles committed.
+*   **Cost guard**: $5 Budget alerts; billing alarm blocked by SCP (`us-east-1`).
 
 ### Phase 7: CI/CD with GitHub Actions (In Progress)
 *   **Git**: branch, PR, conflict, revert (in progress).
