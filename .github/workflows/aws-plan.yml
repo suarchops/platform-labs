@@ -1,0 +1,9 @@
+name: AWS plan skeleton
+on:
+    pull_request:
+jobs:
+    skeleton:
+        runs-on: ubuntu-latest
+        steps:
+          - name: Show context
+            run: echo "Phase 7 Skeleton - no AWS changes yet"
