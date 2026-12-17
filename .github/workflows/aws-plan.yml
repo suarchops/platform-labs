@@ -12,7 +12,12 @@ jobs:
             uses: hashicorp/setup-terraform@v3
             with:
                 terraform_version: 1.17.2
+
+          - name: Check TF fmt
+            run: terraform fmt -check -diff -recursive
+
           - name: Proof - CLI and files exist
             run: |
               terraform version
               ls
+              
