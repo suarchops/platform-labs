@@ -21,7 +21,19 @@ jobs:
             run: |
               terraform init -backend=false
               terraform validate
+          
+          - name: Validate TF state module
+            working-directory: 05-aws-base/01-terraform/03-state
+            run: |
+              terraform init -backend=false
+              terraform validate
 
+          - name: Validate TF OBS module
+            working-directory: 05-aws-base/01-terraform/04-observability
+            run: |
+              terraform init -backend=false
+              terraform validate
+              
           - name: Proof - CLI and files exist
             run: |
               terraform version
