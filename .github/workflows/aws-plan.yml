@@ -16,6 +16,12 @@ jobs:
           - name: Check TF fmt
             run: terraform fmt -check -diff -recursive
 
+          - name: Validate TF net module
+            working-directory: 05-aws-base/01-terraform/02-network
+            run: |
+              terraform init -backend=false
+              terraform validate
+
           - name: Proof - CLI and files exist
             run: |
               terraform version
