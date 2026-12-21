@@ -443,3 +443,10 @@ In game/:
 2. A function runs when **an event triggers** it.
 3. AWS charges for requests, execution **duration** and the configured memory.
 4. Lambda is better than EC2 when we don't need a service/code running 24/7; EC2 is better when we need an **always-on server**, a custom OS, **persistent connections** or long-running work.
+
+## Phase 7 - OIDC for Actions
+1. OIDC gives Terraform temp credentials to AWS.
+2. Temporary is safer because if temp credentials leak, they expire soon.
+3. Plan proves TF can read state + AWS with the role's permissions, and shows diffs. Validate only checks offline syntax; nothing is created.
+
+> Local profile needs "csv" to be created and it is added to credentials. Terraform (+credentials) asks to AWS to make changes.
