@@ -1,6 +1,5 @@
 provider "aws" {
   region  = "eu-north-1"
-  profile = "lab"
 }
 
 data "aws_vpc" "lab" {
