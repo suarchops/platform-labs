@@ -450,3 +450,5 @@ In game/:
 3. Plan proves TF can read state + AWS with the role's permissions, and shows diffs. Validate only checks offline syntax; nothing is created.
 
 > Local profile needs "csv" to be created and it is added to credentials. Terraform (+credentials) asks to AWS to make changes.
+
+> Professional pattern for every PR body: what changed · why · how verified · risk.
