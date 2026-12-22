@@ -452,3 +452,10 @@ In game/:
 > Local profile needs "csv" to be created and it is added to credentials. Terraform (+credentials) asks to AWS to make changes.
 
 > Professional pattern for every PR body: what changed · why · how verified · risk.
+
+## Git Revert 
+1. Create a new commit that revert last commit.
+```
+A add X -> B revert A (X gone)
+```
+2. Reverting a revert brings the original change back.
