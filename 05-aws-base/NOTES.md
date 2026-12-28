@@ -457,3 +457,8 @@ In game/:
 1. Revert creates a new commit that undoes a previous commit. History is not erased.
 2. For a merge commit, use: git revert -m 1 <merge-sha>  (1 = mainline parent)
 3. Reverting a revert re-applies the original change.
+
+## Git conflict
+1. Two branches change the same line from the same base = conflict on merge.
+2. Markers: <<<<<<< HEAD (current) / ======= / >>>>>>> branch (incoming). Edit, remove markers, git add.
+3. git commit concludes the merge. git merge --abort cancels safely before commit.
