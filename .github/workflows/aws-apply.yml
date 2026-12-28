@@ -1,0 +1,38 @@
+name: AWS apply (network)
+on:
+    push:
+        branches: [main]
+        paths:
+            - "05-aws-base/01-terraform/02-network/**"
+            - ".github/workflows/aws-apply.yml"
+jobs:
+    apply:
+        runs-on: ubuntu-latest
+        permissions:
+            contents: read
+            id-token: write
+        concurrency:
+            group: terraform-network-apply
+            cancel-in-progress: false
+        steps:
+            - name: Check out repo
+              uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 #4
+
+            - name: Install TF
+              uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd #3
+              with:
+                terraform_version: 1.17.2
+
+            - name: Config AWS credentials (OIDC apply)
+              uses: aws-actions/configure-aws-credentials@7474bc4690e29a8392af63c5b98e7449536d5c3a # v4
+              with:
+                role-to-assume: arn:aws:iam::516982327142:role/suarch-gha-apply
+                aws-region: eu-north-1
+            
+            - name: TF apply (NW)
+              working-directory: 05-aws-base/01-terraform/02-network
+              run: |
+                terraform init -input=false -no-color
+                terraform plan -input=false -no-color -out=tfplan
+                terraform apply -input=false -no-color tfplan
+                
