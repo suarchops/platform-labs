@@ -54,10 +54,11 @@ Proving the AWS base with code in `05-aws-base/01-terraform/`:
 *   **Unify**: Providers `~> 6.0`, stable names/tags, lockfiles committed.
 *   **Cost guard**: $5 Budget alerts; billing alarm blocked by SCP (`us-east-1`).
 
-### Phase 7: CI/CD with GitHub Actions (In Progress)
-*   **Git**: branch, PR, conflict, revert (in progress).
-*   **Actions**: triggers, jobs, SHA-pinned actions (pending).
-*   **AWS pipeline**: `plan` on PR, `apply` on `main`, OIDC with no long keys (pending).
+### Phase 7: CI/CD with GitHub Actions (Completed, VALIDATED)
+PR previews and `main` applies without stored AWS keys:
+*   **Git**: branch, PR, conflict (local A/B merge resolved), revert (merge commit `-m 1` rollback, PR #9→#10).
+*   **Actions**: `aws-plan.yml` on PR (fmt + validate x3 + plan), `aws-apply.yml` on push to `main` with `paths:` filter + concurrency group; all actions SHA-pinned.
+*   **AWS pipeline**: GitHub OIDC provider; `suarch-gha-plan` role (PR subject, EC2 Describe + S3 state read/lock) and `suarch-gha-apply` role (`main` ref only, network write + state read/write, saved-plan apply). Live proof: plan `No changes`, apply `0 added, 0 changed, 0 destroyed`.
 
 ## 📂 Repository Structure
 
@@ -65,7 +66,7 @@ Proving the AWS base with code in `05-aws-base/01-terraform/`:
 *   `02-docker-labs/`: Dockerfiles, Docker Compose configurations, and containerized applications.
 *   `03-linux-labs/`: Documentation and Bash scripts for system administration.
 *   `04-kubernetes-labs/`: Kubernetes manifests, Helm, and Kustomize configurations.
-*   `05-aws-base/`: AWS base + Terraform (Phase 5+6 VALIDATED 14/12): VPC 2AZ kept, remote S3 state, logs + alarms + dashboard proof, EC2 game proved/destroyed.
+*   `05-aws-base/`: AWS base + Terraform + CI/CD (Phase 5+6 VALIDATED 14/12, Phase 7 VALIDATED 28/12): VPC 2AZ kept, remote S3 state, logs + alarms + dashboard proof, EC2 game proved/destroyed, PR plan / main apply via OIDC.
 *   `06-voice-cloud/`: Voice on cloud differential (parked for Phase 10).
 
 ## 🛠️ Tech Stack & Tools

@@ -1,8 +1,8 @@
-# AWS Base: Reproducible Cloud + Observability (Phase 5+6 validated)
+# AWS Base: Reproducible Cloud + Observability (Phase 5+6+7 validated)
 
-Hands-on practice building a small but real AWS base with Terraform in `eu-north-1` (school lock, SCP `p-sorb8zol`): VPC 2AZ kept with remote S3 state, Tower Blocks game proved `200 OK` on EC2 then destroyed same day, log + alarm + email as observability proof (dashboard proved, then destroyed). Budget $5 watches, $192.98 credits. Phases 5 and 6 validated.
+Hands-on practice building a small but real AWS base with Terraform in `eu-north-1` (school lock, SCP `p-sorb8zol`): VPC 2AZ kept with remote S3 state, Tower Blocks game proved `200 OK` on EC2 then destroyed same day, log + alarm + email as observability proof (dashboard proved, then destroyed). Budget $5 watches, $192.98 credits. Phases 5, 6 and 7 validated.
 
-Phase 5 = concepts (validated). Phase 6 = Terraform practices in `01-terraform/` (validated). Next is Phase 7 Actions.
+Phase 5 = concepts (validated). Phase 6 = Terraform practices in `01-terraform/` (validated). Phase 7 = CI/CD in repo-root `.github/workflows/` (validated): `aws-plan.yml` previews on PR with the read-only `suarch-gha-plan` OIDC role; `aws-apply.yml` applies a saved plan on push to `main` with `suarch-gha-apply`. No stored AWS keys anywhere.
 
 ## 📂 Repository Structure
 
@@ -15,6 +15,7 @@ Phase 5 = concepts (validated). Phase 6 = Terraform practices in `01-terraform/`
 *   AWS (EC2 `t3.micro`, VPC 2AZ, S3 with versioning, CloudWatch logs + alarms + dashboard, SNS email, IAM `terraform-lab`)
 *   Terraform (`~> 6.0`, S3 backend with `use_lockfile`)
 *   Docker (multi-arch `suarch/game:v1` from `02-docker-labs/06-tower-blocks/`)
+*   GitHub Actions + AWS OIDC (SHA-pinned actions, plan/apply roles, no long keys)
 
 ## 🚀 How to Use
 
