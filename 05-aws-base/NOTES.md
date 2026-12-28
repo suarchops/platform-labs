@@ -462,3 +462,10 @@ In game/:
 1. Two branches change the same line from the same base = conflict on merge.
 2. Markers: <<<<<<< HEAD (current) / ======= / >>>>>>> branch (incoming). Edit, remove markers, git add.
 3. git commit concludes the merge. git merge --abort cancels safely before commit.
+
+## Phase 7 apply pipeline
+1. Plan role trusts pull_request (read-only). Apply role trusts main ref (write). Separate blast radius.
+2. One GitHub OIDC provider per account; roles trust it with different sub conditions.
+3. Each workflow runs on a fresh runner: checkout + install Terraform every time.
+4. Apply uses a saved plan: plan -out=tfplan, then apply tfplan.
+5. No AWS keys in GitHub secrets: OIDC gives temporary env credentials, masked in logs, gone when the job ends.
