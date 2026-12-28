@@ -452,3 +452,8 @@ In game/:
 > Local profile needs "csv" to be created and it is added to credentials. Terraform (+credentials) asks to AWS to make changes.
 
 > Professional pattern for every PR body: what changed · why · how verified · risk.
+
+## Git revert
+1. Revert creates a new commit that undoes a previous commit. History is not erased.
+2. For a merge commit, use: git revert -m 1 <merge-sha>  (1 = mainline parent)
+3. Reverting a revert re-applies the original change.
