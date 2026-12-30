@@ -14,6 +14,7 @@
 ## First checks (in order)
 - Read the SNS email
 - CloudWatch, Alarms. Confirm state "In Alarm"
+- History tab, confirm OK → In alarm timestamp + SNS line
 - Logs Insights, find the triggering ERROR line
 - Recent changes in that window: PR/merge, test, etc.
 - Classify, test vs real service error
